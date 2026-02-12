@@ -1,0 +1,2 @@
+
+Ierodiakonou, K. (2018). Aristotle and Alexander of Aphrodisias on colour. In The Parva Naturalia in Greek, Arabic and Latin Aristotelianism: Supplementing the science of the soul (pp. 77–90). Springer International Publishing.
