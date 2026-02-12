@@ -1,0 +1,2 @@
+
+Akins, K., & Hahn, M. (2000). The peculiarity of color. In S. Davis (Ed.), Color perception: Philosophical, psychological, artistic, and computational perspectives (pp. 215–257). Oxford University Press.
