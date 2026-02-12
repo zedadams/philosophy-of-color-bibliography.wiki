@@ -1,0 +1,2 @@
+
+Caston, V. (2005). The spirit and the letter: Aristotle on perception. In R. Sorabji (Ed.), Metaphysics, soul, and ethics in ancient thought: Themes from the work of Richard Sorabji (pp. 245–320). Clarendon Press.
