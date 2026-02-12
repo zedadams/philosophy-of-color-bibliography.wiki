@@ -1,0 +1,1 @@
+Gaukroger, S. (1981). Aristotle on the function of sense perception. Studies in History and Philosophy of Science Part A, 12(1), 75–89.
