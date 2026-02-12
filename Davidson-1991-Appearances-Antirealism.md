@@ -1,0 +1,5 @@
+Davidson, J. D. (1991). Appearances, antirealism, and Aristotle. Philosophical Studies, 63(2), 147–166.
+
+Argues against Nussbaum’s reading of Aristotle as a Putnam-esque internal realist. He argues that the only putative evidence for such a reading involves massively distorting Aristotle’s deference to common sense: Aristotle thinks we can defer to common sense because it is reliable, not because truth is relative to conceptual schemes. Basically, it seems that Nussbaum conflates internal realism with perceptual realism, in effect assuming that to be a perceptual realist you have to be an internal realist.  (To be honest, I think McDowell does the same thing, just not as explicitly.)
+
+“Aristotle’s refusal to take up the question “which animal species is the standard of truth?,” one would have thought … was because (given his realism) it is a meaningless question.” (161)
