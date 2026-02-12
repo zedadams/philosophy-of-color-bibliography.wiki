@@ -1,0 +1,1 @@
+Akins, K. (1996). Of sensory systems and the “aboutness” of mental states. The Journal of Philosophy, 93(7), 337–372.
