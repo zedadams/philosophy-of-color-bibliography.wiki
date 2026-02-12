@@ -1,0 +1,23 @@
+Burnyeat, M. F. (1992b). Is an Aristotelian philosophy of mind still credible? In M. C. Nussbaum & A. O. Rorty (Eds.), Essays on Aristotle’s De Anima (pp. 15–26). Clarendon Press.
+
+[Essay written, presented and passed around in 1983. Published in 1995 (unfinished)]
+
+Short summary: Aristotle’s psychology is the culmination of his physics.  Since his physics is untenable today, his psychology is, too. 
+
+Longer summary:
+
+Burnyeat argues against the functionalist interpretation of Aristotle in the Nussbaum-Putnam line, claiming that the position only makes sense because both authors are using Sorabji’s reading to bring Aristotle into line with a post-Cartesian tradition of physics.  He writes:
+
+The thesis fails as an interpretation of Aristotle because it fails to notice that Aristotle’s conception of the material or physical side of the soul-body relation is one which no modern functionalist could share; no modern functionalist could share it because no modern philosopher, whatever his persuasions, could share it. 16
+
+Burnyeat criticizes the interest of Aristotle scholars to try and fit Aristotle’s mind into the current debate without recognizing how wide a gulf separates the ancient physics from the post-Cartesian physics.  The former is structured around the interests of functions and many different causes, opposed to the latter and its emphasis on a particular and narrow notion of physical causality.
+
+Burnyeat begins by pointing out the distinction in Aristotle between alteration (as the change-of-property) involved in being causally effected, and the actuality (as the change-of-modal-status) in being activated by something.  He points out that Aristotle always refers to perception as the latter, and uses an example to distinguish the difference: “(i) a man who has not learnt a subject, for example grammar, but who has the capacity of doing so, (ii) a man who has learnt grammar, (iii) a man who is currently using the grammatical knowledge he has learned” (19).  Alteration is the move from i to ii (the loss of the property of ignorance and gaining property of knowing), whereas actualization is ii to iii (the modal shift from potentially using and actually using something).  
+
+However, the whole notion of modern physics is that all causality is i to ii, and so when Sorabji reads Aristotle’s account of the eye he claims it is causal in that sense.  But Burnyeat thinks this is being projected onto Aristotle’s physics, when instead Aristotle’s world “is a world in which colours, sounds, and smells are as real as the primary qualities, and they are the chief factors in the causal explanation of perception” (19-20).  As such, when Aristotle moves in 2.12 to discuss the eye taking on the form not the matter as in the case of the signet ring, Burnyeat thinks we need to avoid the Cartesian notion of physics and realize it is “not a literal physiological change of quality in the organ” (22).  Instead, it is possible for Aristotle just to discuss the function of perception, seeing or hearing, and its application to a situation where the world is in view, without wondering how it is that the sensory systems work.
+
+To explain why Aristotle holds such an odd position, Burnyeat points out that for Aristotle’s functionalism, perception doesn’t require any ‘deeper’ explanation:
+
+For Aristotle, such capacities are part of animal life and in Aristotle’s world the emergence of life does not require explanation.  For Aristotle it is the existence of life that explains why animals have the physical constitutions they do, not the other way around.  The unity of science is achieved from the top down, not from the bottom up, which is the way we have seen it since the seventeenth century. 22
+
+So Burnyeat suggests that the theory that the mental supervenes on the physical is something we develop in light of the assurance of the ultimate reality of the physical and the attempt to explain the mental, and perception, as supervenient: “I take it that a minimum condition for the unity of modern science is this, that in any two worlds where the physical facts are the same, the mental facts are the same; they are the same because the mental facts are supervenient on the physical facts, even if the supervenience is not predictable” 23.  But this is not Aristotle’s stance, since he holds final causes and functions are real, and that the soul is immaterial.  So, while “Aristotle has a non-Cartesian conception of the soul, we are stuck with a more or less Cartesian conception of the physical.  To be truly Aristotelian, we would have to stop believing that the emergence of life or mind requires explanation” 26.
