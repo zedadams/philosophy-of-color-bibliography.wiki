@@ -122,7 +122,7 @@
 
 - [Kuhl, P. K. (2004). Early language acquisition: Cracking the speech code. *Nature Reviews Neuroscience*, 5(11), 831–843.](Kuhl-2004-Early-Language-Acquisition)
 
-- [Kulvicki, J. (YEAR NEEDED). *Images in mind* [COMPLETE CITATION NEEDED]. PUBLISHER.](Kulvicki-YEAR-Images-Mind)
+- [Kulvicki, J. (2013). *Images*. Routledge.](Kulvicki-2013-Images)
 
 - [Lindsey, D. T., & Brown, A. M. (2006). Universality of color names. *Proceedings of the National Academy of Sciences*, 103(44), 16608–16613.](Lindsey-Brown-2006-Universality-Color-Names)
 
