@@ -1,0 +1,2 @@
+
+Cory, T. S. (2023). How light makes color visible: The reception of some Greco-Arabic theories (Aristotle, Avicenna, Averroes) in medieval Paris, 1240s–50s. In K. Krause, L. Xavier López-Farjeat, N. A. Oschman (Eds.), Contextualizing premodern philosophy (pp. 181–224). Routledge.
