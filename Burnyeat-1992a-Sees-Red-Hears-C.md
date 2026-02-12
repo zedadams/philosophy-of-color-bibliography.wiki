@@ -1,6 +1,5 @@
 Burnyeat, M. F. (1992a). How much happens when Aristotle sees red and hears middle C? Remarks on De Anima 2.7–8. In M. C. Nussbaum & A. O. Rorty (Eds.), Essays on Aristotle’s De Anima (pp. 421–434). Clarendon Press.
-[Back to contents](https://docs.google.com/document/d/176letPKRD5Rhp3CrXibcNomcas0uvduKpA9D_ne2q6E/edit?tab=t.0#bookmark=id.934tqxsik1j)
-[Back to Aristotle bibliography](https://docs.google.com/document/d/176letPKRD5Rhp3CrXibcNomcas0uvduKpA9D_ne2q6E/edit?tab=t.0#bookmark=id.yyap0saqpgt8)
+
 
 Burnyeat develops sections in de Anima 2.7-8 which discuss sight and hearing.  Burnyeat’s main goal is to separate out the ancient notion of the ‘activity’ of perception from the modern notion of the ‘activity’ or motion.  The former refers to the ‘alteration’ we experience by becoming aware of the sensible form of the external world, whereas the latter means an actual physical movement (by light waves or sound) that impinges upon the body and produces physiological reactions; the former is a rational change, the latter causal.  In the Cartesian tradition, this leads to the odd breakdown where sensations are physical and sensing is mental; we are physically impinged by objects, but they appear to mind as mental sensations. 
 
