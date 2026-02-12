@@ -1,0 +1,2 @@
+
+Ananth, M. (2024). Aristotle and Huygens on color and light. In D. Keyt and C. Shields (Eds.), Principles and praxis in ancient Greek philosophy: Essays in ancient Greek philosophy in honor of Fred D. Miller, Jr. (pp. 213–225). Springer International Publishing.
